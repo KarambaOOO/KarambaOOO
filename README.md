@@ -8,7 +8,7 @@ Currently focused on:
 - Network Security
 - Threat Detection
 - SIEM Fundamentals
-- Azure Fundamentals (AZ-900)
+- Azure 
 - Web Security Testing
 
 ## Skills
