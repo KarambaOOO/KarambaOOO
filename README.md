@@ -1,6 +1,6 @@
 ## Hi, I'm Leu (Karamba) 👋
 
-Aspiring SOC Analyst transitioning into Cybersecurity.
+Junior SOC Analyst | Blue Team | Network & Web Security
 
 Currently focused on:
 
